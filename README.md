@@ -1,12 +1,4 @@
-## Hi there 👋
-
-<!--
-**Igorbrito77/Igorbrito77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...# Olá, eu sou o Igor 👋
+# Olá, eu sou o Igor 👋
 
 Desenvolvedor Full Stack na Lemobs, formado em Ciência da Computação pela UFRRJ.
 
@@ -49,10 +41,3 @@ Os outros repositórios contam o caminho até aqui, dos primeiros trabalhos da f
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/igor-brito-a88744125)
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
