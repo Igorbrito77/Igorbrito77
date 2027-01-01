@@ -1,4 +1,4 @@
-# Olá, eu sou o Igor 👋
+# Bora codar 💻
 
 [English](https://github.com/Igorbrito77/Igorbrito77/blob/main/README.md) · **Português**
 

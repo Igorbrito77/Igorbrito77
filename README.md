@@ -1,4 +1,4 @@
-# Hi, I'm Igor 👋
+# Let's code 💻
 
 **English** · [Português](https://github.com/Igorbrito77/Igorbrito77/blob/main/README.pt-BR.md)
 
