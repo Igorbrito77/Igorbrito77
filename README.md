@@ -13,6 +13,11 @@ Meal ordering system for cafeterias. Employees build their plate and place one o
 
 `TypeScript` `NestJS` `React` `PostgreSQL` `Docker`
 
+### 🏠 [Property Rental](https://github.com/Igorbrito77/lab-claude)
+Web application for listing and renting properties, with filters, a map, notifications and chat between owners and people looking for a place. I built it from scratch with Claude Code to practice an organized way of developing with AI: every feature goes through a written spec, a plan, execution and verification, with automated tests.
+
+`TypeScript` `NestJS` `GraphQL` `Angular` `PostgreSQL` `Docker`
+
 ### ❄️ [Winter Compiler](https://github.com/Igorbrito77/Compilador-Winter)
 Compiler for a custom programming language with functions, loops, `switch`, arrays and matrices. Coursework for the Compilers class at UFRRJ.
 

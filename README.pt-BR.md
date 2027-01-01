@@ -13,6 +13,11 @@ Sistema de pedidos para refeitórios. O funcionário monta o prato e faz um pedi
 
 `TypeScript` `NestJS` `React` `PostgreSQL` `Docker`
 
+### 🏠 [Aluguel de imóveis](https://github.com/Igorbrito77/lab-claude)
+Aplicação web para anunciar e alugar imóveis, com filtros, mapa, notificações e conversa entre o proprietário e quem procura um lugar. Construí do zero com o Claude Code, para praticar um jeito organizado de desenvolver com IA: toda funcionalidade passa por especificação escrita, plano, execução e verificação, com testes automatizados.
+
+`TypeScript` `NestJS` `GraphQL` `Angular` `PostgreSQL` `Docker`
+
 ### ❄️ [Compilador Winter](https://github.com/Igorbrito77/Compilador-Winter)
 Compilador de uma linguagem de programação própria, com funções, laços, `switch`, vetores e matrizes. Trabalho da disciplina de Compiladores da UFRRJ.
 
