@@ -2,36 +2,17 @@
 
 **English** · [Português](https://github.com/Igorbrito77/Igorbrito77/blob/main/README.pt-BR.md)
 
-Full Stack Developer at Lemobs, with a degree in Computer Science from UFRRJ, the Federal Rural University of Rio de Janeiro, Brazil.
+I mainly work with **TypeScript**, **NestJS**, **React** and **PostgreSQL**. In my most recent projects, I use Claude Code, working from written specs and with automated tests.
 
-In my projects, I mainly use **TypeScript**, **NestJS**, **React** and **PostgreSQL**.
+## My path
 
-## Featured projects
-
-### 🍽️ [Cardápio Online](https://github.com/Igorbrito77/Cardapio-Online-Full-Stack)
-Meal ordering system for cafeterias. Employees build their plate and place one order a day, and the administrator sees how many portions of each item to prepare. It has automated tests, and a single Docker command starts everything. I built the first version without AI, and now I develop it with Claude Code, working from written specs.
-
-`TypeScript` `NestJS` `React` `PostgreSQL` `Docker`
-
-### 🏠 [Property Rental](https://github.com/Igorbrito77/lab-claude)
-Web application for listing and renting properties, with filters, a map, notifications and chat between owners and people looking for a place. I built it from scratch with Claude Code to practice an organized way of developing with AI: every feature goes through a written spec, a plan, execution and verification, with automated tests.
-
-`TypeScript` `NestJS` `GraphQL` `Angular` `PostgreSQL` `Docker`
-
-### ❄️ [Winter Compiler](https://github.com/Igorbrito77/Compilador-Winter)
-Compiler for a custom programming language with functions, loops, `switch`, arrays and matrices. Coursework for the Compilers class at UFRRJ.
-
-`C++` `Lex` `Yacc`
-
-### 📡 [Indoor Positioning](https://github.com/Igorbrito77/Monitoramento-Indoor)
-Finds which room a device is in from the strength of its Wi-Fi signal, since GPS is unreliable indoors. In tests, the KNN classifier was right up to 98% of the time.
-
-`Python` `Scapy` `pandas` `scikit-learn`
-
-### 🐹 [Golang Journey](https://github.com/Igorbrito77/Golang-Journey)
-My Go studies: concurrency with goroutines, a website monitor and small programs, such as a bank and an online store.
-
-`Go`
+| Year | Projects | What was new |
+|---|---|---|
+| **Up to 2019** | [UFRRJ coursework](https://github.com/Igorbrito77/ufrrj-ciencia-da-computacao), [Winter Compiler](https://github.com/Igorbrito77/Compilador-Winter), [BladeRock RPG](https://github.com/Igorbrito77/BladeRock-RPG), [Game CPT](https://github.com/Igorbrito77/Game-CPT), [first web projects](https://github.com/Igorbrito77/estudos-web) | C, C++, Java, Python, Node.js |
+| **2020 and 2021** | [Sports Shop API](https://github.com/Igorbrito77/Nest-Api-Sports-Shop), [Be The Hero](https://github.com/Igorbrito77/Full-Stack-Ongs-Application), [Indoor Positioning](https://github.com/Igorbrito77/Monitoramento-Indoor) | TypeScript, NestJS, React, React Native, scikit-learn |
+| **2023 and 2024** | [Organo](https://github.com/Igorbrito77/Clube-ReactJS), [Golang Journey](https://github.com/Igorbrito77/Golang-Journey) | Go, and going back to React |
+| **2025** | [Cardápio Online](https://github.com/Igorbrito77/Cardapio-Online-Full-Stack), a meal ordering system I started without AI | NestJS and React in the same project, Docker |
+| **2026 and 2027** | [Property Rental](https://github.com/Igorbrito77/lab-claude), [Football Squad Maker](https://github.com/Igorbrito77/Football-Squad-Maker) | GraphQL, Angular, development guided by written specs |
 
 ## Technologies
 
@@ -42,9 +23,3 @@ My Go studies: concurrency with goroutines, a website monitor and small programs
 | **Database** | PostgreSQL |
 | **Tools** | Docker, Jest, Swagger, Git |
 | **Also worked with** | Java with Spring Boot, Python, Go, C and C++ |
-
-My other repositories show how I got here, from my first college assignments to my most recent studies.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/igor-brito-a88744125)
