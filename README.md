@@ -1,43 +1,45 @@
-# Olá, eu sou o Igor 👋
+# Hi, I'm Igor 👋
 
-Desenvolvedor Full Stack na Lemobs, formado em Ciência da Computação pela UFRRJ.
+**English** · [Português](https://github.com/Igorbrito77/Igorbrito77/blob/main/README.pt-BR.md)
 
-Nos meus projetos, uso principalmente **TypeScript**, **NestJS**, **React** e **PostgreSQL**.
+Full Stack Developer at Lemobs, with a degree in Computer Science from UFRRJ, the Federal Rural University of Rio de Janeiro, Brazil.
 
-## Projetos em destaque
+In my projects, I mainly use **TypeScript**, **NestJS**, **React** and **PostgreSQL**.
 
-### 🍽️ [Cardápio Online](https://github.com/Igorbrito77/Cardapio-Online-Full-Satck)
-Sistema de pedidos para refeitórios. O funcionário monta o prato e faz um pedido por dia, e o administrador vê quantas porções preparar de cada item. Tem testes automatizados e sobe inteiro com um comando do Docker. Comecei sem IA e hoje evoluo o projeto com o Claude Code, a partir de especificações escritas.
+## Featured projects
+
+### 🍽️ [Cardápio Online](https://github.com/Igorbrito77/Cardapio-Online-Full-Stack)
+Meal ordering system for cafeterias. Employees build their plate and place one order a day, and the administrator sees how many portions of each item to prepare. It has automated tests, and a single Docker command starts everything. I built the first version without AI, and now I develop it with Claude Code, working from written specs.
 
 `TypeScript` `NestJS` `React` `PostgreSQL` `Docker`
 
-### ❄️ [Compilador Winter](https://github.com/Igorbrito77/Compilador-Winter)
-Compilador de uma linguagem de programação própria, com funções, laços, `switch`, vetores e matrizes. Trabalho da disciplina de Compiladores da UFRRJ.
+### ❄️ [Winter Compiler](https://github.com/Igorbrito77/Compilador-Winter)
+Compiler for a custom programming language with functions, loops, `switch`, arrays and matrices. Coursework for the Compilers class at UFRRJ.
 
 `C++` `Lex` `Yacc`
 
-### 📡 [Monitoramento Indoor](https://github.com/Igorbrito77/Monitoramento-Indoor)
-Ferramenta que coleta a intensidade do sinal de Wi-Fi em pontos de um ambiente e monta a base de dados usada para localizar dispositivos em locais fechados, onde o GPS falha. Inclui experimentos de classificação com KNN.
+### 📡 [Indoor Positioning](https://github.com/Igorbrito77/Monitoramento-Indoor)
+Finds which room a device is in from the strength of its Wi-Fi signal, since GPS is unreliable indoors. In tests, the KNN classifier was right up to 98% of the time.
 
 `Python` `Scapy` `pandas` `scikit-learn`
 
 ### 🐹 [Golang Journey](https://github.com/Igorbrito77/Golang-Journey)
-Meus estudos de Go: concorrência com goroutines, um monitor de sites e pequenos programas, como um banco e uma loja online.
+My Go studies: concurrency with goroutines, a website monitor and small programs, such as a bank and an online store.
 
 `Go`
 
-## Tecnologias
+## Technologies
 
-| Área | O que uso |
+| Area | What I use |
 |---|---|
-| **Back-end** | TypeScript, Node.js, NestJS, Express, TypeORM |
-| **Front-end** | JavaScript, React, HTML, CSS |
-| **Banco de dados** | PostgreSQL |
-| **Ferramentas** | Docker, Jest, Swagger, Git |
-| **Também já usei** | Java com Spring Boot, Python, Go, C e C++ |
+| **Back end** | TypeScript, Node.js, NestJS, Express, TypeORM |
+| **Front end** | JavaScript, React, HTML, CSS |
+| **Database** | PostgreSQL |
+| **Tools** | Docker, Jest, Swagger, Git |
+| **Also worked with** | Java with Spring Boot, Python, Go, C and C++ |
 
-Os outros repositórios contam o caminho até aqui, dos primeiros trabalhos da faculdade aos estudos mais recentes.
+My other repositories show how I got here, from my first college assignments to my most recent studies.
 
-## Contato
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/igor-brito-a88744125)
